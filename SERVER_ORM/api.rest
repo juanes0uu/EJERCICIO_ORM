@@ -1,0 +1,26 @@
+### Obtener todos
+GET http://localhost:8080/usuarios
+
+### Obtener uno
+GET http://localhost:8080/usuarios/1
+
+### Crear
+POST http://localhost:8080/usuarios
+Content-Type: application/json
+
+{
+    "nombre": "Luis",
+    "email": "luis@sena.edu.co",
+    "telefono": "3001234567"
+}
+
+### Actualizar
+PUT http://localhost:8080/usuarios/1
+Content-Type: application/json
+
+{
+    "telefono": "3000000000"
+}
+
+### Eliminar
+DELETE http://localhost:8080/usuarios/1
